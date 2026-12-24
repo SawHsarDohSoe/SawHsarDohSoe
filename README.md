@@ -25,7 +25,7 @@ Backend API built with **Django 5** and **Django REST Framework**.
 - Optimized ORM queries to avoid N+1 issues and leveraged `Q`/`F` expressions for filtering.
 - Verified endpoints with a structured Postman test collection.
 
-### [campus_trip](https://github.com/SawHsarDohSoe)
+### [campus_trip](https://github.com/SawHsarDohSoe)](https://github.com/SawHsarDohSoe/campus-trip)
 Web application deployed end-to-end across **Vercel** and **Render**, handling production builds and live environment configuration.
 
 ### [Innoz](https://github.com/Alpha-KiloTech-Pioneers)
