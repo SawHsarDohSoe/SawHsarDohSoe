@@ -42,5 +42,5 @@ Collaborative software project developed within the **Alpha-KiloTech-Pioneers** 
 
 ## Connect
 - **GitHub:** [github.com/SawHsarDohSoe](https://github.com/SawHsarDohSoe)
-- **LinkedIn:** [linkedin.com/in/your-linkedin](https://linkedin.com/in/your-linkedin)
-- **Email:** your-email@example.com
+- **LinkedIn:** [linkedin.com/in/hsar-doh-soe-8b6822245](https://www.linkedin.com/in/hsar-doh-soe-8b6822245/)
+- **Email:** dohsoe231@gmail.com
